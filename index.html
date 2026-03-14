@@ -2,164 +2,66 @@
 <html>
 
 <head>
-  <title>TACTIC</title>
+  <title>WAMP</title>
 
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-    rel="stylesheet">
+        rel="stylesheet">
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-  <!-- <link rel="icon" href="./static/images/favicon.svg"> -->
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
 </head>
 
 <body>
   <section class="hero">
     <div class="hero-body">
       <div class="container is-max-desktop">
+
+        <!-- Title -->
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <h1 class="title is-2 publication-title">TACTIC: Tactile and Vision Conditioned Contact Centric Control for Whole-Arm Manipulation</h1>
-            <div class="is-size-5 publication-authors">
-              <h5>Author Names Omitted for Anonymous Review</h5>
-            </div>
-
-            <div class="column has-text-centered">
-              <div class="publication-links">
-
-                <!-- <span class="link-block">
-                  <a href="" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-youtube"></i>
-                    </span>
-                    <span>Video</span>
-                  </a>
-                </span> -->
-
-                <span class="link-block">
-                  <a href="./rss_757_supplementary_appendix.pdf" target="_blank"
-                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-file-alt"></i>
-                    </span>
-                    <span>Appendix</span>
-                  </a>
-                </span>
-
-                <span class="link-block">
-                  <a href="./exo.html"
-                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-cog"></i>
-                    </span>
-                    <span>Exoskeleton</span>
-                  </a>
-                </span>
-
-                <span class="link-block">
-                  <a href="./skin.html"
-                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-hand-paper"></i>
-                    </span>
-                    <span>Skin Sensor</span>
-                  </a>
-                </span>
-
-              </div>
-            </div>
+            <h1 class="title is-2 publication-title">WAMP</h1>
           </div>
         </div>
-        <!-- Video -->
-        <div class="columns is-centered">
-          <div class="column is-four-fifths">
-            <div class="publication-video" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);">
-              <iframe
-                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
-                src="https://www.youtube.com/embed/8SV7uHCuCu8?autoplay=1&loop=1&playlist=8SV7uHCuCu8&mute=1&modestbranding=1&rel=0&showinfo=0&color=white&iv_load_policy=3"
-                title="TACTIC Video"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
-            </div>
-            <p style="text-align: center; margin-top: 8px; font-size: 0.85rem; color: #888;"><i class="fas fa-volume-up"></i> Click to unmute</p>
-          </div>
-        </div>
-        <!--/ Video -->
 
-        <!-- Abstract. -->
-        <div class="columns is-centered has-text-centered">
-          <div class="column is-four-fifths">
-            <!--        <h2 class="title is-4">Abstract</h2>-->
-            <div class="content has-text-justified">
-              <p>
-                <b> Abstract: </b> Whole-arm manipulation involves direct contact with the environment while the robot 
-                completes a task by distributing contact across multiple links as contacts form, slide, and break. This 
-                setting breaks common implicit assumptions in many learning-based manipulation pipelines: arm configuration 
-                tightly couples motion and contact forces, contact state is partially observed under occlusion, and purely 
-                learned rollouts can become physically inconsistent under distribution shift because many multi-link contact 
-                configurations are sparsely represented in the data. To address this, we propose TACTIC (Tactile and Vision 
-                Conditioned Contact-Centric Control), a receding-horizon controller for whole-arm manipulation. TACTIC uses 
-                a contact-centric hybrid predictive model that combines RGB-D, distributed tactile sensing, and a compact 2D 
-                proximity representation. The model couples a learned, action-conditioned latent dynamics model with analytical 
-                kinematics through contact Jacobians, enabling rollouts of future contact configurations and interaction forces. 
-                TACTIC integrates these rollouts into a sampling-based MPC planner with contact-aware action sampling: contact 
-                Jacobian-based projections steer sampled action sequences toward force-modulating directions, and objectives 
-                defined over predicted proximity and interaction forces trade task progress against whole-arm force regulation. 
-                We evaluate TACTIC in simulation against state-of-the-art model-based and model-free methods, and perform 
-                ablations that isolate the contribution of each design choice. Across experiments, TACTIC consistently outperforms 
-                other methods. We further demonstrate real-world performance on a robot with distributed tactile sensing across 
-                three whole-arm manipulation tasks that require multi-contact trajectories: turning over and repositioning a manikin, 
-                and goal-reaching in a 3D dynamic maze.
-              </p>
-            </div>
-          </div>
-        </div>
-        <!--/ Abstract. -->
-
-        <h2 class="title has-text-centered">Overview</h2>
-
+        <!-- Figure -->
         <div class="columns is-centered">
           <div class="column is-four-fifths">
             <figure class="image">
               <img src="./static/images/overview_fig.png"
-                   alt="TACTIC system overview"
+                   alt="WAMP overview"
                    style="width: 100%; height: auto;">
             </figure>
+          </div>
+        </div>
+
+        <!-- Abstract -->
+        <div class="columns is-centered">
+          <div class="column is-four-fifths">
+            <div class="content has-text-justified">
+              <p>
+                <b>Abstract:</b> Whole-arm manipulation requires robots to reason about and use contact beyond the end-effector, 
+                both to facilitate task execution and to remain robust to disturbances, modeling error, and uncertain environments. 
+                Existing approaches largely rely on reactive controllers and receding-horizon optimization to regulate contact forces 
+                online, but these local methods can converge to geometrically feasible configurations from which downstream force 
+                regulation becomes difficult. In contrast, standard motion planners typically optimize for reachability and path 
+                quality without explicitly accounting for whether the resulting contact locations will be easy to regulate. We propose 
+                <b>WAMP</b> (<b>W</b>hole-<b>A</b>rm <b>M</b>anipulability <b>P</b>lanner), a planning framework that generates 
+                whole-arm trajectories with high directional manipulability at contact locations, thereby planning for regulability 
+                over the full task horizon. WAMP combines RRT-based global search with IPOPT-based trajectory optimization. RRT provides 
+                diverse feasible trajectory seeds in a non-convex contact-rich search space, and trajectory optimization refines these 
+                seeds using an objective that explicitly maximizes directional manipulability at contact locations. We evaluate WAMP in 
+                two representative scenarios, goal reaching in a contact-rich 3D maze and a caregiving-inspired robot-assisted bed bathing 
+                task. Across both settings, WAMP produces plans with higher directional manipulability at contacts and, when coupled with 
+                MPC during execution, improves downstream force regulation while maintaining competitive task completion performance 
+                relative to baseline approaches.
+              </p>
+            </div>
           </div>
         </div>
 
       </div>
     </div>
   </section>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8 has-text-centered">
-          <div class="content">
-            <p>Page template borrowed from <a href="https://nerfies.github.io"><span class="dnerf">Nerfies</span></a>.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
-
 </body>
 
 </html>
